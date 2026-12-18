@@ -1,2 +1,5 @@
 # Executables are published as GitHub release assets.
 /AllyPad_*.exe
+/build/
+/.zig-cache/
+/Source/.zig-cache/
