@@ -17,6 +17,10 @@ Run the same file on both devices.
 - Optional video and audio streaming with Sunshine and Moonlight.
 - Steam shortcut integration. English and German interface.
 
+## In use
+
+![AllyPad's PC-side controller monitor with an active Wi-Fi connection](media/pc-gaming.png)
+
 ## Setup
 
 1. Start AllyPad on the handheld and the PC. For the first pairing, connect both to the same trusted local network.
