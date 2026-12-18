@@ -1,6 +1,8 @@
 # AllyPad
 
-Use your ROG Ally as a wireless controller for your Windows PC. Includes desktop controls, live performance monitoring and optional game streaming.
+Use your ROG Ally or ROG Xbox Ally as a wireless controller for your Windows PC. Includes desktop controls, live performance monitoring and optional game streaming.
+
+![AllyPad running on a ROG Xbox Ally X20 with touchpad controls and live PC metrics](media/ally-touchpad.jpg)
 
 ## Download
 
@@ -13,13 +15,17 @@ Run the same file on both devices.
 - Xbox controller emulation with direct XInput forwarding and adjustable send rates.
 - Remote desktop input with touchpad, keyboard, mouse and volume controls.
 - Local network pairing, Bluetooth Classic support and automatic reconnection.
-- Live ping, send rate, FPS history, 1% low and 0.1% low readings.
+- Live ping, send rate, GPU/CPU/RAM/VRAM metrics, FPS and frametime history with 1% and 0.1% lows.
 - Optional video and audio streaming with Sunshine and Moonlight.
 - Steam shortcut integration. English and German interface.
 
-## In use
+## Screenshots
 
-![AllyPad's PC-side controller monitor with an active Wi-Fi connection](media/pc-gaming.png)
+| Handheld performance view | PC receiver |
+| --- | --- |
+| [![Live FPS and frametime chart on the handheld](media/ally-performance.jpg)](media/ally-performance.jpg) | [![PC-side controller monitor with an active Wi-Fi connection](media/pc-gaming.png)](media/pc-gaming.png) |
+
+*Device name anonymized in the handheld photos.*
 
 ## Setup
 
